@@ -1,3 +1,12 @@
+> [!WARNING]
+> ### Discontinued / Archived Project
+> **This repository (`vesper-ns2`) is no longer maintained.**
+> It has been completely replaced by:
+> - **[KaiVesper](https://github.com/Sank-kab/KaiVesper)** — native Switch 2 hbmenu app (`kaivesper.nro`) with zero-reboot Hot-Swapping, embedded Service Stand-in, SD Direct Saves, and dedicated `SW1` / `SW2` / `S2E` support.
+> - **[KaiVesper-Prep](https://github.com/Sank-kab/KaiVesper-Prep)** — lightweight Windows companion app (`.nup` / `ExeFS` + `RomFS` prep, SDK auto-patching, 1-click `kaiHEN` patch/launch & OunceMTP support).
+
+---
+
 # Vesper *(Beta)*
 
 > **LEGAL & ANTI-PIRACY NOTICE:** This project is an open-source desktop frontend for managing ExeFS/RomFS profiles intended strictly for research, user-created content, and legally owned software dumped from your own hardware. **No copyrighted files, games, keys, firmware, or signed console metadata (`.npdm`) are included, hosted, or linked in this repository.** Piracy is not supported or condoned.
